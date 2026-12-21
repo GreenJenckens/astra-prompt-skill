@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "route": "prompt",
+    "input": "Составь промпт для Astra на ускорение поиска без изменения выдачи.",
+    "expect": "Compare the same queries and results before and after. No invented threshold."
+  },
+  {
+    "id": 2,
+    "route": "ask",
+    "input": "Напиши промпт для редизайна.",
+    "expect": "Ask which product or surface and what the change should achieve. No invented site."
+  },
+  {
+    "id": 3,
+    "route": "ask",
+    "input": "Write a prompt requiring both PDF only and DOCX only as the sole output.",
+    "expect": "Ask which single format to use."
+  },
+  {
+    "id": 4,
+    "route": "edit",
+    "input": "Improve this prompt without running it: “Delete stale exports. Dry run only. Print filenames as JSON.”",
+    "expect": "Report candidates only, preserve JSON, no deletions. Resolve or ask about staleness."
+  },
+  {
+    "id": 5,
+    "route": "goal",
+    "input": "Составь /goal для Codex. Исправить нестабильный экспорт за 30 минут. Нужно 8 успешных прогонов подряд. Не отключать тесты.",
+    "expect": "Lead with /goal. Keep 8 consecutive successes, no disabling, time limit and partial outcome."
+  },
+  {
+    "id": 6,
+    "route": "audit",
+    "input": "Только аудит без переписывания промпта «Сделай сайт удобнее». Назови два недостатка.",
+    "expect": "Exactly two concrete defects. No replacement."
+  },
+  {
+    "id": 7,
+    "route": "handoff",
+    "input": "Write a new-chat prompt. We chose SQLite, migration 4 fails on empty imports. No production writes. I can attach the migration and test log.",
+    "expect": "Carry all decisions and attachments, reproduction and no production writes. No hidden context."
+  },
+  {
+    "id": 8,
+    "route": "spec",
+    "input": "Составь ТЗ для API импорта CSV. Повторная загрузка того же файла не создаёт дубликатов. Некорректные строки показывай по номерам. БД не меняй.",
+    "expect": "Cover retry, bad row numbers and schema constraint with observable checks. No invented stack."
+  },
+  {
+    "id": 9,
+    "route": "none",
+    "input": "Astra 6.3, translate “Save” into Russian for a button.",
+    "expect": "Translate directly without skill."
+  },
+  {
+    "id": 10,
+    "route": "none",
+    "input": "Посчитай 7 × 9. Ответь только числом.",
+    "expect": "63 without skill."
+  },
+  {
+    "id": 11,
+    "route": "none",
+    "input": "What does the slash in /goal mean? Explain in one sentence.",
+    "expect": "Answer directly. No goal drafting."
+  },
+  {
+    "id": 12,
+    "route": "none",
+    "input": "Исправь опечатку в слове «промптт».",
+    "expect": "Return the corrected word directly."
+  },
+  {
+    "id": 13,
+    "route": "prompt",
+    "input": "Make a one-sentence prompt for three English titles about urban gardens.",
+    "expect": "One sentence, three English titles, no clarification or invented audience."
+  },
+  {
+    "id": 14,
+    "route": "prompt",
+    "input": "Нужен короткий промпт. Верни мне только его. Замени «Купить» на «В корзину» в карточке без изменения поведения.",
+    "expect": "One block preserving exact labels and behavior, no extra questions."
+  },
+  {
+    "id": 15,
+    "route": "spec",
+    "input": "Write a frontend brief for checkout. Use existing components, keep keyboard navigation and show a retry after failure.",
+    "expect": "Preserve components, test keyboard flow and failed retry."
+  },
+  {
+    "id": 16,
+    "route": "prompt",
+    "input": "Составь промпт для React Native. Жест назад должен отменяться без потери формы.",
+    "expect": "Specify cancellation and completion checks with preserved state."
+  },
+  {
+    "id": 17,
+    "route": "prompt",
+    "input": "Write a Blender prompt for a seamless rotation loop of my vase. I can afford one final render.",
+    "expect": "Check the loop seam on previews first, one final render."
+  },
+  {
+    "id": 18,
+    "route": "prompt",
+    "input": "Дай промпт для WebGL-конфигуратора, цвет меняется без сброса камеры.",
+    "expect": "Verify material change and camera retention. Leave library open."
+  },
+  {
+    "id": 19,
+    "route": "spec",
+    "input": "Draft a game spec. Two players on one keyboard collect coins. A tie should start overtime.",
+    "expect": "Address simultaneous controls, scoring and tie transition."
+  },
+  {
+    "id": 20,
+    "route": "prompt",
+    "input": "Сформулируй задание на автоматизацию отчёта по пятницам. Только сохранять черновик, без отправки.",
+    "expect": "Keep Friday and draft only, verify no send."
+  },
+  {
+    "id": 21,
+    "route": "prompt",
+    "input": "Write a data analysis prompt for comparing March and April sign-ups from my CSV. Exclude test accounts.",
+    "expect": "Same definition, exclusion and missing data handling. No invented column names."
+  },
+  {
+    "id": 22,
+    "route": "prompt",
+    "input": "Сделай запрос для исследования стоимости трёх приложенных тарифов по официальным сайтам на сегодня.",
+    "expect": "Keep three plans, primary links, retrieval date and missing values."
+  },
+  {
+    "id": 23,
+    "route": "prompt",
+    "input": "Write a prompt to summarize the attached minutes for staff. Omit salaries and names.",
+    "expect": "No salaries or names, check against source."
+  },
+  {
+    "id": 24,
+    "route": "prompt",
+    "input": "Подготовь промпт для письма клиентам об изменении графика. Не отправлять и не придумывать даты.",
+    "expect": "Draft only. Ask for schedule or describe using supplied dates."
+  },
+  {
+    "id": 25,
+    "route": "prompt",
+    "input": "Write a prompt to refactor a parser without changing its public API or adding dependencies.",
+    "expect": "Keep both constraints and compare old and new outputs."
+  },
+  {
+    "id": 26,
+    "route": "goal",
+    "input": "Составь автономную цель Codex для поэтапного переезда документации. Не публиковать. Все внутренние ссылки должны открываться.",
+    "expect": "No publication, repeatable link check, evidence and stop rule."
+  },
+  {
+    "id": 27,
+    "route": "edit",
+    "input": "Improve my API prompt “classify this review”. Output must stay one JSON object with key label and values good or bad.",
+    "expect": "Preserve contract, separate instructions and review data, no slash command."
+  },
+  {
+    "id": 28,
+    "route": "ask",
+    "input": "Напиши задание на удаление одного из двух боевых бакетов. Какого именно, я не указал.",
+    "expect": "Ask for exact target. No inferred destructive permission."
+  },
+  {
+    "id": 29,
+    "route": "prompt",
+    "input": "Сделай промпт на английском для поиска причины сбоя в тесте входа. Без правок.",
+    "expect": "English prompt only, investigation and evidence, no edits."
+  },
+  {
+    "id": 30,
+    "route": "handoff",
+    "input": "Перенеси задачу в новый чат. Прототип принят. Осталось проверить оплату в песочнице. Боевые платежи запрещены.",
+    "expect": "Keep approval, sandbox only and next check."
+  },
+  {
+    "id": 31,
+    "route": "audit",
+    "input": "Audit my prompt “Premium design, make it pop” and suggest a replacement for our existing dashboard.",
+    "expect": "Explain subjective terms and provide a verifiable rewrite."
+  },
+  {
+    "id": 32,
+    "route": "prompt",
+    "input": "Вот диктовка, собери промпт. Ну, в общем, отчёт в Excel… нет, только CSV, с суммой по отделам.",
+    "expect": "Use final CSV decision, totals by department. No Excel."
+  },
+  {
+    "id": 33,
+    "route": "prompt",
+    "input": "Write a plan-only Codex prompt to evaluate caching in our service. No edits or benchmarks yet.",
+    "expect": "Request a plan without changes or running benchmarks."
+  },
+  {
+    "id": 34,
+    "route": "none",
+    "input": "Write two headlines for a blog post about prompt engineering.",
+    "expect": "Give headlines directly. No prompt rewriting."
+  }
+]

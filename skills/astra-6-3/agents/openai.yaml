@@ -1,0 +1,6 @@
+interface:
+  display_name: "Astra Prompt"
+  short_description: "Turn rough notes into testable prompts and briefs"
+  default_prompt: "Use $astra-6-3 to turn my notes into a ready-to-copy prompt in my language."
+policy:
+  allow_implicit_invocation: true

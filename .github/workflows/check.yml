@@ -1,0 +1,14 @@
+name: Check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tests/check.py
+      - run: python3 tests/prepare.py --ids 1 3 9 > /dev/null
+      - run: node --check docs/app.js

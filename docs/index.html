@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Astra Prompt — Prompt writing skill for Codex</title>
+    <meta
+      name="description"
+      content="Turn rough notes into prompts, technical briefs and Codex goals with clear acceptance checks for GPT-6.3 Astra."
+    />
+    <meta
+      property="og:title"
+      content="Astra Prompt — Prompt writing skill for Codex"
+    />
+    <meta
+      property="og:description"
+      content="Turn rough notes into prompts, technical briefs and Codex goals with clear acceptance checks for GPT-6.3 Astra."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://greenjenckens.github.io/astra-prompt-skill/social.png"
+    />
+    <meta
+      property="og:url"
+      content="https://greenjenckens.github.io/astra-prompt-skill/"
+    />
+    <link
+      rel="canonical"
+      href="https://greenjenckens.github.io/astra-prompt-skill/"
+    />
+    <link
+      rel="alternate"
+      hreflang="ru"
+      href="https://greenjenckens.github.io/astra-prompt-skill/ru.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://greenjenckens.github.io/astra-prompt-skill/"
+    />
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong
+        ><img width="34" height="34" src="icon.svg" alt="" />Astra
+        Prompt</strong
+      >
+      <nav>
+        <a href="#install">Install</a><a href="#guide">Guide</a
+        ><a href="#faq">FAQ</a>
+      </nav>
+      <a href="ru.html" lang="ru">RU</a
+      ><button id="theme" aria-label="Dark theme">◐</button
+      ><a href="https://github.com/GreenJenckens/astra-prompt-skill"
+        >GitHub ↗</a
+      >
+    </header>
+    <main>
+      <div class="hero">
+        <div>
+          <small>CODEX SKILL &nbsp; / &nbsp; GPT-6.3 ASTRA</small>
+          <h1>Rough notes.<br /><em>Clear prompts.</em></h1>
+          <p>
+            Turn rough notes into prompts, technical briefs and Codex goals with
+            clear acceptance checks for GPT-6.3 Astra.
+          </p>
+          <a class="cta" href="#install">Install skill ↓</a>
+          <a
+            class="release"
+            href="https://github.com/GreenJenckens/astra-prompt-skill/releases/latest"
+            >Latest release ↗</a
+          >
+        </div>
+        <section class="demo" aria-label="Examples">
+          <small>STATIC EXAMPLES</small>
+          <div class="tabs">
+            <button aria-pressed="true">Code</button
+            ><button aria-pressed="false">UI</button
+            ><button aria-pressed="false">Data</button
+            ><button aria-pressed="false">/goal</button>
+          </div>
+          <article>
+            <h2>Before</h2>
+            <p>$astra-6-3 Write a prompt. Going back loses the price filter.</p>
+            <h2>After</h2>
+            <p id="ex0">
+              Fix the price filter in the catalog. Set a price range, open a
+              product and go back. Verify that both the range and the matching
+              products are restored. Check that Reset still shows the full
+              catalog. Report the changes and both test results.
+            </p>
+          </article>
+          <article hidden>
+            <h2>Before</h2>
+            <p>
+              $astra-6-3 Draft a brief for keyboard access to our dialog. Keep
+              the design.
+            </p>
+            <h2>After</h2>
+            <p id="ex1">
+              Make the existing dialog usable by keyboard. Reuse its components
+              and styles. Verify focus enters on open, Tab and Shift+Tab stay
+              inside, and Escape closes it and restores focus to the opener.
+              Return the tested key sequence and any gaps.
+            </p>
+          </article>
+          <article hidden>
+            <h2>Before</h2>
+            <p>
+              $astra-6-3 Write a prompt to explain falling sales from the
+              attached CSV.
+            </p>
+            <h2>After</h2>
+            <p id="ex2">
+              Check whether sales fell across comparable periods in the CSV.
+              Inspect gaps and duplicates. Show the calculation, identify
+              segments behind the change where the fields allow it, and separate
+              observed shifts from possible causes.
+            </p>
+          </article>
+          <article hidden>
+            <h2>Before</h2>
+            <p>
+              $astra-6-3 Draft a /goal for flaky CSV import tests. Budget 45
+              minutes.
+            </p>
+            <h2>After</h2>
+            <p id="ex3">
+              /goal Stabilize the CSV import tests within 45 minutes. Reproduce
+              the failure and compare each change under the same conditions.
+              Keep assertions intact. Stop on consistent passes and a green
+              import suite, a hard blocker or timeout. Report runs, failures and
+              remaining uncertainty.
+            </p>
+          </article>
+          <button data-copy="ex0">Copy prompt</button>
+        </section>
+      </div>
+      <section id="install">
+        <h2>Quick install</h2>
+        <p>
+          Run in a terminal with Node.js, npm and Git. This installs globally
+          for Codex via the third-party skills CLI.
+        </p>
+        <div class="cmd">
+          <code id="command"
+            >npx --yes skills@1.12.1 add GreenJenckens/astra-prompt-skill
+            --skill astra-6-3 -a codex -g -y</code
+          ><button data-copy="command">Copy</button>
+        </div>
+        <p>
+          Open a new Codex chat and try
+          <code
+            >$astra-6-3 Write a prompt. Going back loses the price filter.</code
+          >
+        </p>
+        <a
+          href="https://github.com/GreenJenckens/astra-prompt-skill/releases/latest/download/astra-6-3.zip"
+          >Download ZIP</a
+        >
+        ·
+        <a
+          href="https://github.com/GreenJenckens/astra-prompt-skill/blob/main/README.md#manual"
+          >Manual setup</a
+        >
+      </section>
+      <section id="guide">
+        <h2>Using Astra Prompt</h2>
+        <div class="row">
+          <h3>01 &nbsp; Draft</h3>
+          <p>
+            Start with $astra-6-3 and describe the result. Ask for a short
+            prompt or a detailed specification with acceptance checks.
+          </p>
+        </div>
+        <div class="row">
+          <h3>02 &nbsp; Review</h3>
+          <p>
+            Paste a draft. Ask for an audit only to identify conflicts, or
+            request a rewrite that keeps your constraints.
+          </p>
+        </div>
+        <div class="row">
+          <h3>03 &nbsp; Hand off</h3>
+          <p>
+            For a fresh chat include decisions, files and test results. For an
+            iterative /goal add permissions, stopping conditions and any budget.
+          </p>
+        </div>
+        <a
+          href="https://github.com/GreenJenckens/astra-prompt-skill/tree/main/skills/astra-6-3/references"
+          >Domain guides ↗</a
+        >
+        ·
+        <a
+          href="https://github.com/GreenJenckens/astra-prompt-skill/blob/main/tests/REPORT.md"
+          >Test report ↗</a
+        >
+      </section>
+      <section id="faq">
+        <h2>FAQ</h2>
+        <details>
+          <summary>What can I give it?</summary>
+          <p>
+            Paste a rough idea, a voice transcript or a prompt. Include any
+            fixed constraints. Attach relevant files again when starting a new
+            chat.
+          </p>
+        </details>
+        <details>
+          <summary>Will it run the task?</summary>
+          <p>
+            Drafting ends with text. Review permissions and facts before giving
+            that text to an agent.
+          </p>
+        </details>
+        <details>
+          <summary>Does it enable Persistent reasoning?</summary>
+          <p>
+            No. The API client controls reasoning settings. Use /goal only in a
+            Codex client that supports Goals.
+          </p>
+        </details>
+        <details>
+          <summary>How do I update or remove it?</summary>
+          <p>
+            Back up edits, remove only the installed astra-6-3 folder, then
+            reinstall for an update. Restart Codex if discovery is stale.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      Independent project. No affiliation with OpenAI.
+      <a
+        href="https://github.com/GreenJenckens/astra-prompt-skill/blob/main/LICENSE"
+        >MIT</a
+      >
+    </footer>
+    <div role="status"></div>
+  </body>
+</html>

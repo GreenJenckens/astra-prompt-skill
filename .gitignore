@@ -1,0 +1,9 @@
+.env*
+__pycache__/
+*.zip
+*.log
+*.jsonl
+node_modules/
+PROGRESS.md
+batch.txt
+.DS_Store

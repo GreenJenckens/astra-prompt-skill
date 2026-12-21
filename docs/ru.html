@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Astra Prompt — Скилл для составления промптов в Codex</title>
+    <meta
+      name="description"
+      content="Превращайте черновики в промпты, ТЗ и цели Codex с понятными критериями готовности для GPT-6.3 Astra."
+    />
+    <meta
+      property="og:title"
+      content="Astra Prompt — Скилл для составления промптов в Codex"
+    />
+    <meta
+      property="og:description"
+      content="Превращайте черновики в промпты, ТЗ и цели Codex с понятными критериями готовности для GPT-6.3 Astra."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://greenjenckens.github.io/astra-prompt-skill/social.png"
+    />
+    <meta
+      property="og:url"
+      content="https://greenjenckens.github.io/astra-prompt-skill/ru.html"
+    />
+    <link
+      rel="canonical"
+      href="https://greenjenckens.github.io/astra-prompt-skill/ru.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="ru"
+      href="https://greenjenckens.github.io/astra-prompt-skill/ru.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://greenjenckens.github.io/astra-prompt-skill/"
+    />
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong
+        ><img width="34" height="34" src="icon.svg" alt="" />Astra
+        Prompt</strong
+      >
+      <nav>
+        <a href="#install">Установка</a><a href="#guide">Справка</a
+        ><a href="#faq">FAQ</a>
+      </nav>
+      <a href="index.html" lang="en">EN</a
+      ><button id="theme" aria-label="Тёмная тема">◐</button
+      ><a href="https://github.com/GreenJenckens/astra-prompt-skill"
+        >GitHub ↗</a
+      >
+    </header>
+    <main>
+      <div class="hero">
+        <div>
+          <small>CODEX SKILL &nbsp; / &nbsp; GPT-6.3 ASTRA</small>
+          <h1>Из заметок<br /><em>в промпт.</em></h1>
+          <p>
+            Превращайте черновики в промпты, ТЗ и цели Codex с понятными
+            критериями готовности для GPT-6.3 Astra.
+          </p>
+          <a class="cta" href="#install">Установить ↓</a>
+          <a
+            class="release"
+            href="https://github.com/GreenJenckens/astra-prompt-skill/releases/latest"
+            >Свежий релиз ↗</a
+          >
+        </div>
+        <section class="demo" aria-label="Примеры">
+          <small>ГОТОВЫЕ ПРИМЕРЫ</small>
+          <div class="tabs">
+            <button aria-pressed="true">Код</button
+            ><button aria-pressed="false">UI</button
+            ><button aria-pressed="false">Данные</button
+            ><button aria-pressed="false">/goal</button>
+          </div>
+          <article>
+            <h2>До</h2>
+            <p>
+              $astra-6-3 Составь промпт. При возврате сбрасывается фильтр цены.
+            </p>
+            <h2>После</h2>
+            <p id="ex0">
+              Исправь фильтр цены в каталоге. Задай диапазон, открой товар и
+              вернись назад. Проверь, что сохранились и диапазон, и подходящие
+              товары. Убедись, что сброс по-прежнему показывает весь каталог.
+              Опиши изменения и результаты обеих проверок.
+            </p>
+          </article>
+          <article hidden>
+            <h2>До</h2>
+            <p>
+              $astra-6-3 Составь ТЗ на управление диалогом с клавиатуры. Сохрани
+              дизайн.
+            </p>
+            <h2>После</h2>
+            <p id="ex1">
+              Добавь управление диалогом с клавиатуры. Сохрани компоненты и
+              стили. Проверь, что при открытии фокус внутри, Tab и Shift+Tab не
+              выходят за пределы окна, а Escape закрывает его и возвращает фокус
+              на кнопку открытия. Укажи проверенные действия и пробелы.
+            </p>
+          </article>
+          <article hidden>
+            <h2>До</h2>
+            <p>
+              $astra-6-3 Напиши промпт для разбора падения продаж по
+              приложенному CSV.
+            </p>
+            <h2>После</h2>
+            <p id="ex2">
+              Проверь, снизились ли продажи за сопоставимые периоды в CSV. Найди
+              пропуски и дубли. Покажи расчёт и вклад сегментов, если позволяют
+              поля. Отдели наблюдения от возможных причин.
+            </p>
+          </article>
+          <article hidden>
+            <h2>До</h2>
+            <p>
+              $astra-6-3 Подготовь /goal для нестабильных тестов импорта CSV.
+              Бюджет 45 минут.
+            </p>
+            <h2>После</h2>
+            <p id="ex3">
+              /goal Устрани нестабильность тестов импорта CSV за 45 минут.
+              Воспроизведи сбой и сравнивай правки в тех же условиях. Сохрани
+              проверки. Остановись при стабильных повторах и успешном наборе
+              тестов импорта, непреодолимом препятствии или исчерпании времени.
+              Укажи число запусков, сбои и оставшиеся сомнения.
+            </p>
+          </article>
+          <button data-copy="ex0">Копировать промпт</button>
+        </section>
+      </div>
+      <section id="install">
+        <h2>Установка</h2>
+        <p>
+          Выполните в терминале с Node.js, npm и Git. Сторонний инструмент
+          skills установит скилл для Codex во всех проектах.
+        </p>
+        <div class="cmd">
+          <code id="command"
+            >npx --yes skills@1.12.1 add GreenJenckens/astra-prompt-skill
+            --skill astra-6-3 -a codex -g -y</code
+          ><button data-copy="command">Копировать</button>
+        </div>
+        <p>
+          Откройте новый чат Codex и напишите
+          <code
+            >$astra-6-3 Составь промпт. При возврате сбрасывается фильтр
+            цены.</code
+          >
+        </p>
+        <a
+          href="https://github.com/GreenJenckens/astra-prompt-skill/releases/latest/download/astra-6-3.zip"
+          >Скачать ZIP</a
+        >
+        ·
+        <a
+          href="https://github.com/GreenJenckens/astra-prompt-skill/blob/main/README.ru.md#manual"
+          >Ручная установка</a
+        >
+      </section>
+      <section id="guide">
+        <h2>Как пользоваться</h2>
+        <div class="row">
+          <h3>01 &nbsp; Составить</h3>
+          <p>
+            Начните с $astra-6-3 и опишите результат. Попросите короткий промпт
+            или подробное ТЗ с критериями приёмки.
+          </p>
+        </div>
+        <div class="row">
+          <h3>02 &nbsp; Проверить</h3>
+          <p>
+            Вставьте черновик. Попросите только аудит противоречий или новую
+            редакцию с сохранением ограничений.
+          </p>
+        </div>
+        <div class="row">
+          <h3>03 &nbsp; Передать</h3>
+          <p>
+            Для нового чата укажите решения, файлы и результаты тестов. Для
+            /goal добавьте полномочия, условия остановки и известный бюджет.
+          </p>
+        </div>
+        <a
+          href="https://github.com/GreenJenckens/astra-prompt-skill/tree/main/skills/astra-6-3/references"
+          >Справочники ↗</a
+        >
+        ·
+        <a
+          href="https://github.com/GreenJenckens/astra-prompt-skill/blob/main/tests/REPORT.md"
+          >Результаты тестов ↗</a
+        >
+      </section>
+      <section id="faq">
+        <h2>FAQ</h2>
+        <details>
+          <summary>Что можно дать на вход?</summary>
+          <p>
+            Идею, расшифровку голосовой заметки или старый промпт. Добавьте
+            ограничения. В новом чате приложите нужные файлы заново.
+          </p>
+        </details>
+        <details>
+          <summary>Скилл выполнит задачу?</summary>
+          <p>
+            При составлении промпта вы получите текст. Проверьте полномочия и
+            факты перед передачей агенту.
+          </p>
+        </details>
+        <details>
+          <summary>Он включает Persistent reasoning?</summary>
+          <p>
+            Нет. Параметры API задаёт клиент. Используйте /goal в версиях Codex
+            с поддержкой Goals.
+          </p>
+        </details>
+        <details>
+          <summary>Как обновить или удалить?</summary>
+          <p>
+            Сохраните свои правки и удалите только установленную папку
+            astra-6-3. Для обновления установите заново. Если список не
+            изменился, перезапустите Codex.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      Независимый проект без связи с OpenAI.
+      <a
+        href="https://github.com/GreenJenckens/astra-prompt-skill/blob/main/LICENSE"
+        >MIT</a
+      >
+    </footer>
+    <div role="status"></div>
+  </body>
+</html>
