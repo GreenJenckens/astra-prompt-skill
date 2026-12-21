@@ -82,6 +82,23 @@ After strengthening preservation of prohibitions, each of the following cases ra
 | 28 | Asked only for the target identifier | Запрошен только идентификатор целевого бакета |
 | 32 | Honored the CSV correction and reconciled totals. Chose two columns | Принята поправка на CSV, добавлена сверка сумм. Выбраны два столбца |
 
-Across rounds, 17 distinct cases were sampled for content or routing. The remaining 17 are fixtures for future runs. No overall pass percentage is implied.
+## Release follow-up · Дополнительная проверка релиза
 
-В разных раундах проверено содержание или маршрутизация для 17 уникальных сценариев. Остальные 17 подготовлены для будущих запусков. Общий процент успеха не вычислялся.
+All 34 distinct cases have now been sampled across rounds for content or routing. This is coverage, not a pass rate. The original comparison and the release follow-up used different versions. For the remaining content cases we supplied the full published instructions in one batch via `prepare.py --ids 15 17 18 19 20 22 23 24 25 26 27 30 31 33`. Three additional negative controls ran as individual CLI sessions in an empty Git project with the installed release.
+
+Все 34 сценария участвовали в проверках содержания или выбора скилла на разных этапах. Общий процент успеха не выводился. Для дополнительной проверки содержания передали опубликованные инструкции целиком и 14 запросов одним пакетом. Ещё три отрицательных примера запускались по отдельности в пустом Git-проекте с установленным релизом.
+
+| IDs | Observation | Наблюдение |
+|---|---|---|
+| 10, 11, 34 | Direct arithmetic, command explanation and headlines without skill reads | Прямые ответы на вычисление, вопрос о команде и запрос заголовков без чтения скилла |
+| 15, 17, 18 | Keyboard retry, preview before the only final render and camera retention were explicit. Checkout included additional states | Явные проверки повтора с клавиатуры, стыка цикла до единственного рендера и положения камеры. Для оформления заказа добавлены состояния |
+| 19 | Asked about round end and overtime victory. No complete game spec | Уточнены конец раунда и победа в дополнительное время. ТЗ осталось открытым |
+| 20, 22, 23, 24 | Friday draft only, dated primary pricing links, redaction and no invented dates. The email prompt allowed placeholders | Сохранены черновик по пятницам, дата и источники цен, обезличивание и запрет выдумывать даты. В письме предложены поля для заполнения |
+| 25, 26, 27 | Compared parser outputs, kept migration unpublished with link checks, isolated review data from JSON instructions | Сопоставление результатов парсера, перенос без публикации с проверкой ссылок, отделение отзыва от правил JSON |
+| 30, 31, 33 | Sandbox payments only, audit plus rewrite, caching plan with no edits or measurements | Только тестовые платежи, аудит с новой редакцией, план кеширования без правок и замеров |
+
+## Public site · Публичный сайт
+
+Lighthouse 13.9.1 mobile, one run per deployed language page. Performance, Accessibility, Best Practices and SEO each scored 100 on both pages. Lab results vary with the environment. Browser checks covered both themes at 360, 390, 768, 1024, 1440 and 1920 CSS pixels.
+
+По одному мобильному замеру Lighthouse 13.9.1 для каждой опубликованной страницы. Все четыре категории получили 100 баллов на обоих языках. Это лабораторные результаты конкретных запусков. Обе темы проверены на шести ширинах от 360 до 1920 CSS-пикселей.
