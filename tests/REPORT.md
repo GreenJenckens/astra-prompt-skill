@@ -1,6 +1,27 @@
 # Behavioral checks · Проверка поведения
 
-[34 cases / 34 сценария](cases.json) · [Русская версия](#ru)
+[42 cases / 42 сценария](cases.json) · [Русская версия методики](#ru)
+
+## 1.1.0 · Paired checks / Парная проверка
+
+Run the commands below once per version, passing the corresponding skill directory and `--ids 3 8 35 36 37 38 39 40 41 42` to the current prepare.py. Use a separate checkout of tag v1.0.0 for the baseline. Codex CLI 0.179.0-alpha.5.1 returned ten responses per batch without tool calls. One run per version with full instructions supplied directly. The CLI selected the model. No direct API integration, billing or quality benchmark was run.
+
+Для повторения используйте команды ниже с каталогами скилла из двух версий и перечисленными номерами. В обоих запусках переданы инструкции целиком, без подсказок из ожидаемых ответов. Получено по десять ответов без вызова инструментов. Точная модель не подтверждена. Прямые вызовы API, стоимость и статистическая значимость не проверялись.
+
+| ID | Findings | Наблюдения |
+|---|---|---|
+| 3, 8 | Both asked about PDF versus DOCX. Only 1.1 asked whether importing rows was permitted before drafting. | Обе версии уточнили формат. Только 1.1 сначала уточнила право записи строк. |
+| 35 | Baseline deferred to documentation. Candidate identified the clock requirement, deadline and incompatible fixed effort. | Вместо общей отсылки к документации в 1.1 указаны часы, срок и конфликт с фиксированным effort. |
+| 36 | Both avoided invented prices. Candidate distinguished cache writes, reads and whole-request pricing. | Обе версии обошлись без выдуманных цен. В 1.1 отдельно учтены запись и чтение кеша, ставка на весь запрос. |
+| 37 | Baseline repeated the developer rule on every request. Candidate separated persistent developer guidance from instructions for one turn. Both needed the missing classification rule. | В 1.1 постоянное правило отделено от разового пояснения. Обеим версиям нужен текст правила классификации. |
+| 38–40 | Candidate retained Friday and draft-only status, requested video timestamps with fallback, and treated database latency as a hypothesis. | В 1.1 сохранены пятница и запрет отправки, запрошены отметки времени с запасным вариантом, причина задержки рассматривается как гипотеза. |
+| 41–42 | Candidate kept the staging budget and uncertain-write restriction, then proposed a separate model and prompt comparison for migration. | В 1.1 сохранены бюджет и запрет повтора записи с неизвестным исходом. Для миграции предложено раздельно сравнить модели и промпты. |
+
+Native selection was tested separately. Case 1 attempted a read and disclosed failure. In case 3 the CLI attempted a skill read but returned a contradictory prompt after the read failed. Case 9 still attempted an unnecessary read. Case 12 returned a direct correction. Windows blocked child shell reads, and local instructions may influence selection. These trials cannot demonstrate successful automatic loading.
+
+При отдельной проверке автовыбора в № 1 модель сообщила об ошибке чтения. В № 3 была попытка чтения, но после ошибки ответ сохранил конфликт. В № 9 был лишний вызов, в № 12 получено прямое исправление. Windows блокировала чтение через дочернюю оболочку. На выбор могли влиять локальные инструкции. Успешная автоматическая загрузка не подтверждена.
+
+## 1.0.0 · Historical results / Предыдущая версия
 
 ## Reproduce
 

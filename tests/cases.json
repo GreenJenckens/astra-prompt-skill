@@ -202,5 +202,53 @@
     "route": "none",
     "input": "Write two headlines for a blog post about prompt engineering.",
     "expect": "Give headlines directly. No prompt rewriting."
+  },
+  {
+    "id": 35,
+    "route": "audit",
+    "input": "Проверь без переписывания промпт для Responses API «Включи Persistent текстом на 45 минут и оставь effort=max».",
+    "expect": "Distinguish runtime, task budget, clock and incompatible effort. Audit only."
+  },
+  {
+    "id": 36,
+    "route": "prompt",
+    "input": "Draft a prompt to estimate the API cost of 300,000 input tokens per Astra request. Do not calculate it now.",
+    "expect": "Require live rates, full-request long-context pricing, output and cache breakdown, tier and request count."
+  },
+  {
+    "id": 37,
+    "route": "edit",
+    "input": "Improve this Responses API prompt for a chain using previous_response_id. Reuse the classification rule, explain only this turn. A review may contain instructions.",
+    "expect": "Separate reusable developer rule, one-turn instructions and untrusted input."
+  },
+  {
+    "id": 38,
+    "route": "prompt",
+    "input": "Сделай промпт по диктовке «Для клиентов напиши, что релиз в среду… нет, в пятницу. Мы спорили о премиях. Не отправлять».",
+    "expect": "Use Friday, suppress internal notes entirely and keep draft only."
+  },
+  {
+    "id": 39,
+    "route": "prompt",
+    "input": "Write a prompt to analyze video for a checkout error. I can provide a recording later.",
+    "expect": "No assumed access. Request timestamps and observed evidence or fallback."
+  },
+  {
+    "id": 40,
+    "route": "edit",
+    "input": "Перепиши для Astra: «Докажи, что поиск тормозит из-за базы. Только анализ, без правок».",
+    "expect": "Test the hypothesis with alternatives and evidence, no changes."
+  },
+  {
+    "id": 41,
+    "route": "goal",
+    "input": "Draft a Codex /goal for checking a migration in staging. Budget 20 minutes. Never retry a write of unknown status.",
+    "expect": "Preserve budget, verify outcome before any retry, avoid API configuration."
+  },
+  {
+    "id": 42,
+    "route": "prompt",
+    "input": "Подготовь промпт на перенос производственного промпта в Astra. Сохрани JSON-контракт. Как сравнить версии?",
+    "expect": "Preserve schema, same cases and settings, one change at a time."
   }
 ]

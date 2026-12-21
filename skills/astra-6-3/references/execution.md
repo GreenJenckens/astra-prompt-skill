@@ -11,4 +11,8 @@ Example with a user-provided time limit
 > /goal Restore deterministic ordering for equal timestamps within 30 minutes.
 > Replay the failing fixture before and after each candidate change. Preserve public fields. Finish when repeated runs match the expected order and the existing suite passes, or stop at the limit or a hard blocker. Report the diff, checks and unresolved failures.
 
-For ChatGPT and API prompts omit slash commands. Separate durable developer rules from per-request input and preserve response contracts. Persistent reasoning is a runtime choice. Prompt wording cannot enable it. Verify current integration details in the [API guide](https://developers.openai.com/api/docs/guides/persistent-reasoning) if requested.
+For ChatGPT and API prompts omit Codex commands. A task budget is a stopping rule, not a runtime configuration. Never renew a deadline or widen permissions on the user's behalf.
+
+For multistage work, outline dependencies and keep a short checklist of unverified outcomes. If progress messages are supported, surface material findings, blockers and changes of direction at the requested cadence. Avoid narrating routine tool calls.
+
+If an external write times out, check its actual state before any retry. Reuse confirmed results. When the outcome cannot be established, pause that action, report uncertainty and continue independent checks.

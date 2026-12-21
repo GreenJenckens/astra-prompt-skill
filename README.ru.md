@@ -51,9 +51,17 @@ $astra-6-3 Напиши короткий промпт. Каталог забыв
 ## Руководство
 
 - [ТЗ и передача контекста](skills/astra-6-3/references/briefs.md) · Сохранение решений, вложений, ограничений и результатов проверок.
-- [Автономные задачи](skills/astra-6-3/references/execution.md) · Цели, бюджеты, препятствия и промпты для API.
+- [Автономные задачи](skills/astra-6-3/references/execution.md) · Цели, бюджеты, препятствия.
 - [Разработка](skills/astra-6-3/references/build.md) · frontend, backend, UI/UX, mobile, WebGL, Blender, анимация, игры, автоматизация и регрессионные проверки.
 - [Доказательства](skills/astra-6-3/references/evidence.md) · Анализ данных, исследования, документы, бизнес и маркетинг.
+
+- [Astra и API](skills/astra-6-3/references/astra.md) · Постоянные правила и разовые инструкции, Persistent, оценка расходов и сравнение версий.
+
+**Пример аудита**
+
+> $astra-6-3 Только аудит запроса для Responses API «Включи Persistent текстом на 45 минут и оставь effort=max».
+
+Проверьте, что ответ разделяет бюджет задачи и параметры клиента, объясняет конфликт настроек и сохраняет формат аудита.
 
 ## FAQ
 
@@ -61,12 +69,12 @@ $astra-6-3 Напиши короткий промпт. Каталог забыв
 
 **Какие клиенты подходят?** Используйте Codex с поддержкой скиллов. Обычные промпты можно перенести в ChatGPT или API. Для Goals нужна поддержка клиента. Persistent reasoning настраивается отдельно.
 
-**Какие есть ограничения?** Автовыбор может пропустить запрос или сработать по ошибке. Ответы различаются. Перепроверьте числа и полномочия. [34 сценария и результаты](tests/REPORT.md).
+**Какие есть ограничения?** Автовыбор может пропустить запрос или сработать по ошибке. Ответы различаются. Перепроверьте числа и полномочия. [42 сценария и результаты](tests/REPORT.md).
 
 **Как обновить или удалить?** Сохраните свои изменения и удалите только установленную папку astra-6-3. Для обновления установите свежий релиз и снова откройте Codex.
 
 ## Источники и лицензия
 
-[GPT-6.3 Astra](https://developers.openai.com/api/docs/guides/latest-model) · [Codex Goals](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex) · [Persistent reasoning](https://developers.openai.com/api/docs/guides/persistent-reasoning) · [Skills](https://developers.openai.com/codex/skills/) · [Prompting](https://learn.chatgpt.com/docs/prompting) · [Agent Skills](https://agentskills.io/specification) · [Evals](https://agentskills.io/skill-creation/evaluating-skills)
+[GPT-6.3 Astra](https://developers.openai.com/api/docs/guides/latest-model) · [Model & pricing](https://developers.openai.com/api/docs/models/gpt-6.3-astra) · [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) · [Codex Goals](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex) · [Persistent reasoning](https://developers.openai.com/api/docs/guides/persistent-reasoning) · [Skills](https://developers.openai.com/codex/skills/) · [Prompting](https://learn.chatgpt.com/docs/prompting) · [Agent Skills](https://agentskills.io/specification) · [Evals](https://agentskills.io/skill-creation/evaluating-skills)
 
 Независимый проект без связи с OpenAI. Приёмы проверки визуала и работы с бюджетом основаны в том числе на гайде Futura AI по Astra 6.3. Авторские материалы распространяются по лицензии [MIT](LICENSE).

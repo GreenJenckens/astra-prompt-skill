@@ -1,5 +1,7 @@
 # Choose checks for the relevant surface
 
+Use the project's actual tools and test commands when known. A successful edit only confirms that an edit was attempted or applied. Inspect the resulting diff and test the affected behavior. Keep examples of libraries or rendering tools optional unless the project or user requires them.
+
 - Software and regression fixes. Capture reproduction, observed and expected behavior. Verify the original failure and an adjacent working case. For refactors compare behavior against the original fixtures. Use project commands when known.
 - Backend and automation. Preserve contracts and permission boundaries. Check malformed inputs, retries and partial failures. For jobs with external effects use a dry run or fixtures where available and verify reruns avoid duplicate effects.
 - Websites, apps and design systems. Preserve existing tokens and components. State which features of a reference matter. Trace the main user journey through relevant loading, empty, failure and success states. Verify actual rendering, keyboard focus and content fit on target widths. For mobile include gesture cancellation, back navigation and state restoration where applicable.

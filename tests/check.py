@@ -18,7 +18,15 @@ for path in Path(".").rglob("*.md"):
         if not link.startswith(("https://", "#")):
             assert (path.parent / link.split("#")[0]).exists(), link
 cases = json.loads(Path("tests/cases.json").read_text("utf8"))
-assert len({row["id"] for row in cases}) == len(cases) >= 30
+assert len({row["id"] for row in cases}) == len(cases) >= 42
+assert set(range(35, 43)) <= {row["id"] for row in cases}
+astra = (root / "references/astra.md").read_text("utf8")
+for route in ("guides/latest-model", "guides/persistent-reasoning",
+              "models/gpt-6.3-astra", "guides/prompt-engineering"):
+    url = "https://developers.openai.com/api/docs/" + route
+    for document in (astra, Path("README.md").read_text("utf8"),
+                     Path("README.ru.md").read_text("utf8")):
+        assert f"({url})" in document, url
 assert all(row["input"] and row["expect"] and row["route"] for row in cases)
 for lang, name in [("en", "index"), ("ru", "ru")]:
     html = Path(f"docs/{name}.html").read_text("utf8")

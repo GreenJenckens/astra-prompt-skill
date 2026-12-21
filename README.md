@@ -51,9 +51,17 @@ For “draft a Codex goal for flaky import tests, 45 minutes, 8 consecutive pass
 ## Guide
 
 - [Briefs and handoffs](skills/astra-6-3/references/briefs.md) · Preserve decisions, attachments, constraints and evidence.
-- [Autonomous tasks](skills/astra-6-3/references/execution.md) · Goals, budgets, blockers and API prompts.
+- [Autonomous tasks](skills/astra-6-3/references/execution.md) · Goals, budgets, and blockers.
 - [Engineering](skills/astra-6-3/references/build.md) · frontend, backend, UI/UX, mobile, WebGL, Blender, animation, games, automation and regression checks.
 - [Evidence](skills/astra-6-3/references/evidence.md) · Data analysis, research, documents, business and marketing.
+
+- [Astra and the API](skills/astra-6-3/references/astra.md) · Persistent reasoning, reusable rules, per-turn instructions, cost estimates and migration checks.
+
+**Audit example**
+
+> $astra-6-3 Audit only. My Responses API prompt says “Enable Persistent in text for 45 minutes and keep effort=max.”
+
+Look for a distinction between task budget and client settings, an explanation of incompatible options and no unsolicited rewrite.
 
 ## FAQ
 
@@ -61,12 +69,12 @@ For “draft a Codex goal for flaky import tests, 45 minutes, 8 consecutive pass
 
 **Which clients work?** Use a Codex client with skills. Copy ordinary prompts to ChatGPT or your API integration. Goals require client support. Persistent reasoning is configured separately.
 
-**What can go wrong?** Automatic selection can miss a request or trigger unnecessarily. Outputs vary. Review numeric limits and permissions. [34 cases and observed results](tests/REPORT.md).
+**What can go wrong?** Automatic selection can miss a request or trigger unnecessarily. Outputs vary. Review numeric limits and permissions. [42 cases and observed results](tests/REPORT.md).
 
 **Update or uninstall?** Back up edits and remove only the installed astra-6-3 folder. To update, install the new release and reopen Codex.
 
 ## Sources and license
 
-[GPT-6.3 Astra](https://developers.openai.com/api/docs/guides/latest-model) · [Codex Goals](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex) · [Persistent reasoning](https://developers.openai.com/api/docs/guides/persistent-reasoning) · [Skills](https://developers.openai.com/codex/skills/) · [Prompting](https://learn.chatgpt.com/docs/prompting) · [Agent Skills](https://agentskills.io/specification) · [Evals](https://agentskills.io/skill-creation/evaluating-skills)
+[GPT-6.3 Astra](https://developers.openai.com/api/docs/guides/latest-model) · [Model & pricing](https://developers.openai.com/api/docs/models/gpt-6.3-astra) · [Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) · [Codex Goals](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex) · [Persistent reasoning](https://developers.openai.com/api/docs/guides/persistent-reasoning) · [Skills](https://developers.openai.com/codex/skills/) · [Prompting](https://learn.chatgpt.com/docs/prompting) · [Agent Skills](https://agentskills.io/specification) · [Evals](https://agentskills.io/skill-creation/evaluating-skills)
 
 Independent project, unaffiliated with OpenAI. Visual review and budgeting practices informed by the Futura AI Astra 6.3 guide. Original materials under [MIT](LICENSE).
